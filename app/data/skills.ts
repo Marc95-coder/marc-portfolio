@@ -19,7 +19,7 @@ export const skillGroups: SkillGroup[] = [
     category: "AI-Assisted Development",
     phase: "tools",
     accent: "blue",
-    skills: ["Cursor", "Claude", "ChatGPT", "Prompt Engineering", "API Integration"],
+    skills: ["Cursor", "Claude", "ChatGPT", "Prompt Engineering", "API Integration", "n8n", "Docker", "LangChain", "Ollama"],
   },
   {
     category: "Currently Learning",
@@ -31,6 +31,6 @@ export const skillGroups: SkillGroup[] = [
     category: "Interests",
     phase: "interests",
     accent: "sky",
-    skills: ["Artificial Intelligence", "LLM Engineering", "Automation", "Modern Web Development"],
+    skills: ["Artificial Intelligence", "LLM Engineering", "Automation", "Modern Web Development", "Cybersecurity"],
   },
 ];

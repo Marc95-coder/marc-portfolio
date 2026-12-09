@@ -15,6 +15,11 @@ const entries: TimelineEntry[] = [
   { kind: "event", title: "Exploring LLM Engineering",   note: "Prompt engineering, APIs, practical experiments" },
   { kind: "event", title: "This Website",                 note: "You're looking at it", highlight: true },
   { kind: "event", title: "Flashcard Learning Platform",  note: "In progress" },
+  { kind: "event", title: "LLM Engineering",               note: "Udemy — AI Engineer Core Track — ~60 % done" },
+  { kind: "event", title: "TryHackMe SOC Level 1",          note: "~90 % done" },
+  { kind: "event", title: "Job Application Agent",          note: "n8n + Claude API automation, self-hosted on Docker" },
+  { kind: "event", title: "Food Roulette",                   note: "PWA — live on GitHub Pages" },
+  { kind: "event", title: "FlashcardApp",                   note: "Desktop app — Java / JavaFX" },
   { kind: "event", title: "… more building",              note: "Always something in progress" },
 ];
 
